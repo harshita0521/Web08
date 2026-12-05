@@ -513,6 +513,522 @@ header{
 }
 
 
+/* MACHINE LEARNING */
+
+.machine-learning {
+    padding: 90px 30px;
+    background-color: var(--white-color);
+}
+
+/* ML Introduction */
+
+.ml-intro {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.ml-description h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.ml-description p {
+    font-size: 15px;
+    color: var(--text-color);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.ml-fact {
+    background-color: var(--light-purple);
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.ml-symbol {
+    display: block;
+    font-size: 70px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.ml-fact h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.ml-fact p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ML Process */
+
+.ml-process {
+    max-width: 1100px;
+    margin: 100px auto 0;
+}
+
+.ml-process > h3,
+.ml-applications > h3 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.ml-process > p {
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.ml-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.ml-step {
+    padding: 25px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.ml-step span {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ml-step h4 {
+    font-size: 17px;
+    margin: 18px 0 12px;
+}
+
+.ml-step p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+/* ML Types */
+
+.ml-types {
+    max-width: 1100px;
+    margin: 100px auto 0;
+}
+
+.ml-types-heading {
+    margin-bottom: 35px;
+}
+
+.ml-types-heading h3 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.ml-types-heading > p:last-child {
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ML Type Cards */
+
+.ml-type-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ml-type-card {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+    padding: 35px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.ml-type-number {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ml-type-info h4 {
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.ml-type-info > p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.ml-example {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--light-purple);
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--dark-color);
+}
+
+/* ML Visual Area */
+
+.ml-type-visual {
+    min-height: 230px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--background-color);
+    border-radius: 8px;
+}
+
+.visual-icon {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.ml-type-visual p {
+    font-size: 13px;
+    color: var(--text-color);
+}
+
+.ml-type-visual strong {
+    font-size: 15px;
+    color: var(--primary-color);
+}
+
+.visual-arrow {
+    color: var(--primary-color);
+    font-size: 20px;
+}
+
+/* ML Applications */
+
+.ml-applications {
+    max-width: 1100px;
+    margin: 100px auto 0;
+}
+
+.ml-app-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.ml-app-card {
+    padding: 25px 20px;
+    background-color: var(--background-color);
+    border-radius: 8px;
+}
+
+.ml-app-card h4 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.ml-app-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* GENERATIVE AI SECTION */
+
+.generative-ai {
+    padding: 100px 8%;
+    background-color: var(--white-color);
+}
+
+/* Introduction */
+
+.gen-intro {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 65px;
+}
+
+.gen-intro-text h3,
+.gen-prompt-info h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.gen-intro-text p,
+.gen-prompt-info p {
+    color: var(--secondary-color);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.gen-intro-highlight {
+    background-color: var(--light-purple);
+    padding: 45px;
+    border-radius: 12px;
+}
+
+.gen-highlight-label {
+    color: var(--purple-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.gen-intro-highlight h3 {
+    font-size: 27px;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.gen-intro-highlight p {
+    color: var(--secondary-color);
+    line-height: 1.7;
+}
+
+/* Section Subheadings */
+
+.gen-process,
+.gen-methods,
+.gen-outputs,
+.gen-responsible {
+    margin-top: 100px;
+}
+
+.gen-subheading {
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.gen-subheading h3 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.gen-subheading > p:last-child {
+    color: var(--secondary-color);
+    line-height: 1.7;
+}
+
+/* Generative AI Process */
+
+.gen-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gen-process-card {
+    padding: 25px;
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.gen-process-card span {
+    color: var(--purple-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.gen-process-card h4 {
+    font-size: 18px;
+    margin: 22px 0 12px;
+}
+
+.gen-process-card p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Generative AI Technologies */
+
+.gen-method-list {
+    border-top: 1px solid var(--border-color);
+}
+
+.gen-method-card {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 20px;
+    padding: 25px 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.gen-method-card > span {
+    color: var(--purple-color);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.gen-method-card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.gen-method-card p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 750px;
+}
+
+/* Generated Content */
+
+.gen-output-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gen-output-card {
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--background-color);
+}
+
+.gen-output-number {
+    color: var(--purple-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.gen-output-card h4 {
+    font-size: 19px;
+    margin: 25px 0 12px;
+}
+
+.gen-output-card p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.gen-output-example {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 12px;
+    background-color: var(--light-purple);
+    color: var(--purple-color);
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Prompt Section */
+
+.gen-prompt {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: center;
+    margin-top: 100px;
+    padding: 45px;
+    background-color: var(--background-color);
+    border-radius: 12px;
+}
+
+.gen-prompt-info h3 span {
+    color: var(--purple-color);
+}
+
+.gen-prompt-example {
+    padding: 30px;
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.prompt-label {
+    color: var(--purple-color);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.prompt-text {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.prompt-details {
+    border-top: 1px solid var(--border-color);
+}
+
+.prompt-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+}
+
+.prompt-details strong {
+    color: var(--purple-color);
+}
+
+.prompt-details span {
+    color: var(--secondary-color);
+    text-align: right;
+}
+
+/* Responsible AI */
+
+.gen-responsible-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gen-responsible-grid div {
+    padding: 25px;
+    border-left: 3px solid var(--purple-color);
+    background-color: var(--background-color);
+}
+
+.gen-responsible-grid h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.gen-responsible-grid p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+
+
+
+   
+
 
 
 /* RESPONSIVE DESIGN */
@@ -570,6 +1086,30 @@ header{
     .branches-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+     .ml-intro {
+        gap: 30px;
+    }
+
+    .ml-process-grid,
+    .ml-app-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gen-process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gen-output-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gen-intro,
+    .gen-prompt {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
 }
 
 
@@ -667,5 +1207,78 @@ header{
 
     .branches-heading h3 {
         font-size: 26px;
+    }
+
+     .machine-learning {
+        padding: 65px 20px;
+    }
+
+    .ml-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .ml-process,
+    .ml-types,
+    .ml-applications {
+        margin-top: 70px;
+    }
+
+    .ml-process-grid,
+    .ml-app-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ml-types-heading h3,
+    .ml-process > h3,
+    .ml-applications > h3 {
+        font-size: 26px;
+    }
+
+    .ml-type-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+
+    .ml-type-info h4 {
+        font-size: 21px;
+    }
+
+     .generative-ai {
+        padding: 70px 6%;
+    }
+
+    .gen-process-grid,
+    .gen-output-grid,
+    .gen-responsible-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gen-intro-highlight,
+    .gen-prompt {
+        padding: 25px;
+    }
+
+    .gen-method-card {
+        grid-template-columns: 35px 1fr;
+        gap: 12px;
+    }
+
+    .gen-subheading h3 {
+        font-size: 25px;
+    }
+
+    .gen-intro-text h3,
+    .gen-prompt-info h3 {
+        font-size: 25px;
+    }
+
+    .prompt-details div {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .prompt-details span {
+        text-align: left;
     }
 }
