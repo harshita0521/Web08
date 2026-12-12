@@ -19,6 +19,7 @@
                 <li><a href="#types">AI Universe</a></li>
                 <li><a href="#generative">Generative AI</a></li>
                 <li><a href="#playground">Playground</a></li>
+                <li><a href="#applications">Applications</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -46,7 +47,7 @@
                     Explore AI
                 </a>
 
-                <a href="playground" class="btn btn-secondary">
+                <a href="#playground" class="btn btn-secondary">
                     Try AI Playground
                 </a>
             </div>
@@ -54,11 +55,11 @@
 
         
         <div class="hero-visual">
-            <div class="visual-box">
-                <span>AI</span>
-                <p>Ideas into possibilities</p>
-            </div>
-        </div>
+    <div class="visual-box">
+        <img src="images/bottom.jfif" alt="Creative artificial intelligence visual" class="hero-ai-image">
+    </div>
+</div>
+
       </section>
 
       
@@ -107,16 +108,7 @@
 
 
         <div class="about-highlight">
-
-            <span class="highlight-number">AI</span>
-
-            <h3>Beyond Human Instructions</h3>
-
-            <p>
-                From smart assistants to creative tools, AI helps
-                technology perform intelligent tasks in different ways.
-            </p>
-
+    <img src="images/museai.jfif" alt="Glowing neural network representing artificial intelligence" class="about-ai-image">
         </div>
 
     </div>
@@ -922,6 +914,299 @@
     </div>
 
 </section>
+
+
+
+<!-- AI Playground Section -->
+<section class="playground" id="playground">
+
+    <div class="section-heading">
+        <p class="section-tag">05 / YOUR CREATIVE SPACE</p>
+        <h2>Welcome to the <span>AI Playground</span></h2>
+        <p>Turn your imagination into ideas. Write a prompt, choose what you want to create and explore the possibilities of Generative AI.</p>
+    </div>
+
+    <div class="playground-container">
+
+        <!-- Prompt Input Area -->
+        <div class="playground-input">
+
+            <div class="playground-top">
+                <div>
+                    <p class="playground-label">YOUR CREATIVE STUDIO</p>
+                    <h3>What would you like to create?</h3>
+                </div>
+                <span class="demo-tag">INTERACTIVE DEMO</span>
+            </div>
+
+            <label for="ai-prompt">Enter your prompt</label>
+
+            <textarea id="ai-prompt" placeholder="Example: Create a peaceful world with floating islands and glowing stars..."></textarea>
+
+            <p class="prompt-hint">Tip: Be descriptive. Include details, ideas and the style you imagine.</p>
+
+            <div class="generator-options">
+                <label for="output-type">Choose output type</label>
+
+                <select id="output-type">
+                    <option value="text">Text</option>
+                    <option value="image">Image Concept</option>
+                    <option value="music">Music Idea</option>
+                    <option value="video">Video Storyboard</option>
+                    <option value="code">Code</option>
+                </select>
+            </div>
+
+            <button class="generate-btn" id="generate-btn">Generate Result <span>→</span></button>
+
+            <p class="demo-note">This is a simulated AI experience created for demonstration purposes.</p>
+
+        </div>
+
+        <!-- Generated Result Area -->
+        <div class="playground-result">
+
+            <div class="result-top">
+                <div>
+                    <p class="playground-label">YOUR CREATION</p>
+                    <h3>Generated Output</h3>
+                </div>
+                <span class="result-status" id="result-status">Waiting for prompt</span>
+            </div>
+
+            <div class="result-content" id="result-content">
+                <div class="result-placeholder">
+                    <span class="placeholder-symbol">✳</span>
+                    <h4>Your ideas start here.</h4>
+                    <p>Enter a prompt and click Generate to see your result.</p>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button class="result-btn" id="copy-btn" disabled>Copy Result</button>
+                <button class="result-btn" id="regenerate-btn" disabled>Regenerate ↻</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="playground-bottom">
+        <p>Imagine it. Describe it. Create it.</p>
+        <span>Powered by creativity and the possibilities of AI.</span>
+    </div>
+
+</section>
+
+
+<!-- AI Applications Section -->
+<section class="ai-applications" id="applications">
+
+    <div class="section-heading">
+        <p class="section-tag">06 / AI IN THE REAL WORLD</p>
+        <h2>AI Is Everywhere <span>Around Us.</span></h2>
+        <p>From the way we learn to the way we travel, Artificial Intelligence is becoming an important part of our everyday lives.</p>
+    </div>
+
+    <!-- Applications Grid -->
+    <div class="applications-grid">
+
+        <div class="application-card">
+            <span class="application-number">01</span>
+            <h3>Healthcare</h3>
+            <p>AI helps healthcare professionals analyze medical images, study health data and support early disease detection.</p>
+            <span class="application-tag">Better Healthcare</span>
+        </div>
+
+        <div class="application-card">
+            <span class="application-number">02</span>
+            <h3>Education</h3>
+            <p>AI supports personalized learning, language translation, learning assistants and automated study tools.</p>
+            <span class="application-tag">Smarter Learning</span>
+        </div>
+
+        <div class="application-card">
+            <span class="application-number">03</span>
+            <h3>Graphic Design</h3>
+            <p>AI tools help designers explore creative ideas, generate images, remove backgrounds and improve visual workflows.</p>
+            <span class="application-tag">Creative Possibilities</span>
+        </div>
+
+        <div class="application-card">
+            <span class="application-number">04</span>
+            <h3>Entertainment</h3>
+            <p>AI helps recommend movies, music and videos, while also supporting animation, visual effects and content creation.</p>
+            <span class="application-tag">Digital Experiences</span>
+        </div>
+
+        <div class="application-card">
+            <span class="application-number">05</span>
+            <h3>Transportation</h3>
+            <p>AI supports traffic prediction, route planning, driver assistance and the development of autonomous vehicles.</p>
+            <span class="application-tag">Smarter Mobility</span>
+        </div>
+
+        <div class="application-card">
+            <span class="application-number">06</span>
+            <h3>Business</h3>
+            <p>Businesses use AI for customer support, data analysis, product recommendations and understanding customer needs.</p>
+            <span class="application-tag">Business Growth</span>
+        </div>
+
+    </div>
+
+    <!-- Future of AI -->
+    <div class="ai-future">
+
+        <div class="future-content">
+            <p class="section-tag">LOOKING AHEAD</p>
+            <h3>What Could the Future of AI Look Like?</h3>
+            <p>Artificial Intelligence continues to develop and open new possibilities. In the future, AI may help us solve complex problems, discover new scientific solutions and create more personalized digital experiences.</p>
+            <p>However, responsible development, human creativity and thoughtful decision-making will remain important.</p>
+            <a href="#playground" class="future-btn">Explore AI Yourself <span>→</span></a>
+        </div>
+
+        <div class="future-highlight">
+            <span class="future-symbol">AI</span>
+            <h4>The Future Is a Collaboration.</h4>
+            <p>AI can support human ideas, but human imagination gives them purpose.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+        <p class="section-tag">07 / LET'S CONNECT</p>
+        <h2>Have an Idea? <span>Let's Talk.</span></h2>
+        <p>Have a question, suggestion or creative idea? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+
+            <p class="contact-label">GET IN TOUCH</p>
+            <h3>Let's make something meaningful together.</h3>
+
+            <p class="contact-description">
+                Explore the possibilities of Artificial Intelligence
+                and share your thoughts with us.
+            </p>
+
+            <div class="contact-detail">
+                <span class="contact-detail-title">EMAIL</span>
+                <p>hello@museai.com</p>
+            </div>
+
+            <div class="contact-detail">
+                <span class="contact-detail-title">WEBSITE</span>
+                <p>MuseAI – Explore Artificial Intelligence</p>
+            </div>
+
+            <div class="contact-detail">
+                <span class="contact-detail-title">FOLLOW US</span>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+                    <a href="https://www.behance.net/" target="_blank">Behance</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+
+            <h3>Send Us a Message</h3>
+            <p>Fill in the details below to get in touch.</p>
+
+            <form id="contact-form">
+
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" id="contact-email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-subject">Subject</label>
+                    <input type="text" id="contact-subject" placeholder="Enter subject">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message" placeholder="Write your message..."></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Send Message <span>→</span>
+                </button>
+
+                <p id="form-message"></p>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <a href="#home" class="footer-logo">muse<span>ai.</span></a>
+
+            <p>
+                Understand AI. Explore Possibilities.
+                Create Beyond Imagination.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#about">About AI</a>
+            <a href="#types">AI Universe</a>
+            <a href="#ml">Machine Learning</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Discover</h4>
+            <a href="#generative">Generative AI</a>
+            <a href="#playground">AI Playground</a>
+            <a href="#applications">Applications</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-extra">
+            <h4>Keep Exploring.</h4>
+            <p>Curiosity is the beginning of every great idea.</p>
+            <a href="#home" class="back-to-top">Back to Top ↑</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 MuseAI. Created with curiosity and creativity.</p>
+        <p>Explore the possibilities of Artificial Intelligence.</p>
+    </div>
+
+</footer>
 
 
 
